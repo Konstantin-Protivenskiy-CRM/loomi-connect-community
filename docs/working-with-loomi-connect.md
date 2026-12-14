@@ -120,8 +120,8 @@ Holdout groups are small by design, so a per-channel or per-segment comparison
 can swing on a handful of conversions. Before reporting a difference as real,
 work out the sample each arm would need to detect the effect you care about,
 and compare it with what you have. In one campaign the Target-versus-Control
-gap needed roughly 2,400 customers in the holdout to be detectable, which was
-about twenty months at the rate it was filling.
+gap would have needed a holdout several times larger than the one that had
+accumulated, and well over a year more at the rate it was filling.
 
 Say so when the test could not have found the effect. "No difference found"
 and "the test was too small to find one" are different findings, and only one
